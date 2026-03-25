@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="css/common.css">
   <link rel="stylesheet" href="css/header_footer_btn.css">
   <link rel="stylesheet" href="css/about.css">
+  <link rel="stylesheet" href="css/resolutionOverlay.css">
   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
@@ -23,6 +24,12 @@
 </head>
 
 <body>
+
+  <div id="resolutionOverlay">
+    <h1>지원하지 않는 해상도입니다</h1>
+    <p>가로 너비를 1880px 이상으로 확장해 주세요.</p>
+  </div>
+
   <div class="donate_btn">
     <a href="donate.html">
       <img src="img/common/donate_btn_fixed.png" alt="donate_btn_fixed" class="btn_fixed">
@@ -39,7 +46,7 @@
           <li><a href="animals.html">멸종위기동물</a></li>
           <li><a href="donate.html">후원과 참여</a></li>
           <li><a href="goods.html">굿즈샵</a></li>
-        </ul><!-- //.gnb --> 
+        </ul><!-- //.gnb -->
       </nav>
       <ul class="sub ibm">
         <li><a href="#">로그인</a></li>
@@ -49,12 +56,11 @@
   </header>
 
   <div class="wrap">
-    <div class="main" data-aos="fade-up"
-    data-aos-duration="2000">
-      <div class="about_us" >
-        <span class="mangoB"  data-aos="fade-left" data-aos-duration="2100">동물 구호</span>
-        <h3 class="yangjin"  data-aos="fade-left" data-aos-duration="2100">About us</h3>
-        <div class="p_box "  data-aos="fade-left" data-aos-duration="2100">
+    <div class="main" data-aos="fade-up" data-aos-duration="2000">
+      <div class="about_us">
+        <span class="mangoB" data-aos="fade-left" data-aos-duration="2100">동물 구호</span>
+        <h3 class="yangjin" data-aos="fade-left" data-aos-duration="2100">About us</h3>
+        <div class="p_box " data-aos="fade-left" data-aos-duration="2100">
           <p>PEAT 는 기후변화로 인해 멸종 위기에 처한 동물들을<br>
             보호하기 위해 설립된 비정부 기관입니다.</p>
           <p>
@@ -82,8 +88,7 @@
           <p>ogether</p>
         </div>
       </div>
-      <div class="about" data-aos="fade-up"
-      data-aos-duration="1900">
+      <div class="about" data-aos="fade-up" data-aos-duration="1900">
         <div class="mean"><span class="sb">PEAT</span>는 <span class="m">“Protecting Endangered Animals Together”</span>의
           약자로<br>멸종 위기 동물을 함께 보호하자는 의미를 가지고 있습니다.</div><!-- //.mean -->
         <p>우리의 목표는 전 세계의 다양한 멸종 위기 동물들을 보호하고, 그들의 서식지를 보존하는 데 있습니다. 우리는 교육, 연구, 보호 활동을 통해 동물들의 생태계를 지키고, 인간과 자연의 조화로운
@@ -91,12 +96,9 @@
       </div><!-- //.about -->
     </div><!-- //.txt_box -->
     <div class="img_box">
-      <img src="img/about/intro1.png" alt="intro1" class="intro1" data-aos="fade-up"
-      data-aos-duration="2200">
-      <img src="img/about/intro2.png" alt="intro2" class="intro2" data-aos="fade-up"
-      data-aos-duration="2250">
-      <img src="img/about/intro3.png" alt="intro3" class="intro3 " data-aos="fade-up"
-      data-aos-duration="2100">
+      <img src="img/about/intro1.png" alt="intro1" class="intro1" data-aos="fade-up" data-aos-duration="2200">
+      <img src="img/about/intro2.png" alt="intro2" class="intro2" data-aos="fade-up" data-aos-duration="2250">
+      <img src="img/about/intro3.png" alt="intro3" class="intro3 " data-aos="fade-up" data-aos-duration="2100">
     </div><!-- //.img_box -->
   </section>
 
@@ -104,40 +106,40 @@
     <div class="container">
       <h2>우리는 왜 동물을 보호 해야 할까?</h2>
       <div class="things">
-        <ul> 
+        <ul>
           <li>
             <div class="things1" data-aos="flip-left">
               <div class="txt">
                 <span>생태계 균형 유지</span>
-              <p>동물들은 생태계의 중요한 구성원으로, 이들이 사라지면 생태계의 균형이 깨집니다. 이는 다른 동물들과 식물, 그리고 인간에게도 큰 영향을 미칩니다.</p>
-            </div><!-- //.txt -->
+                <p>동물들은 생태계의 중요한 구성원으로, 이들이 사라지면 생태계의 균형이 깨집니다. 이는 다른 동물들과 식물, 그리고 인간에게도 큰 영향을 미칩니다.</p>
+              </div><!-- //.txt -->
             </div><!-- things1 -->
           </li>
           <li>
             <div class="things2" data-aos="flip-right">
               <div class="txt">
                 <span>생물다양성 보존</span>
-              
-              <p>다양한 동물 종의 보존은 지구 생명체의 풍부함과 건강을 의미합니다. 이는 과학 연구, 의약품 개발, 그리고 환경의 안정성을 위해 매우 중요합니다.</p>
-            </div><!-- //.txt -->
-          </div>
+
+                <p>다양한 동물 종의 보존은 지구 생명체의 풍부함과 건강을 의미합니다. 이는 과학 연구, 의약품 개발, 그리고 환경의 안정성을 위해 매우 중요합니다.</p>
+              </div><!-- //.txt -->
+            </div>
           </li>
           <li>
             <div class="things3" data-aos="flip-left">
               <div class="txt">
                 <span>윤리적 책임</span>
-            
-              <p>인간은 동물들에게 피해를 않을 윤리적 책임이 있습 동물들도 고통을 느낄 수 존재이므로, 그들을 보호하는 우리의 도덕적 의무입니다.</p>
-            </div><!-- //.txt -->
-          </div>
+
+                <p>인간은 동물들에게 피해를 않을 윤리적 책임이 있습 동물들도 고통을 느낄 수 존재이므로, 그들을 보호하는 우리의 도덕적 의무입니다.</p>
+              </div><!-- //.txt -->
+            </div>
           </li>
           <li>
-            <div class="things4"  data-aos="flip-right">
+            <div class="things4" data-aos="flip-right">
               <div class="txt">
-              <span>경제적 이익</span>
-              <p>동물 보호는 관광산업, 생태관광, 그리고 농업과 같은 경제 활동에 긍정적인 영향을 미칩니다. 건강한 동물 군락은 지속 가능한 경제 발전에 기여합니다.</p>
-            </div><!-- //.txt -->
-          </div>
+                <span>경제적 이익</span>
+                <p>동물 보호는 관광산업, 생태관광, 그리고 농업과 같은 경제 활동에 긍정적인 영향을 미칩니다. 건강한 동물 군락은 지속 가능한 경제 발전에 기여합니다.</p>
+              </div><!-- //.txt -->
+            </div>
           </li>
         </ul>
       </div><!-- //.things -->
@@ -149,11 +151,9 @@
     <div class="deco3"></div>
     <div class="deco4"></div>
     <div class="core">
-      <h2 data-aos="fade-up"
-      data-aos-anchor-placement="top-bottom">우리의 핵심 가치</h2>
+      <h2 data-aos="fade-up" data-aos-anchor-placement="top-bottom">우리의 핵심 가치</h2>
       <div class="we">
-        <ul class="list" data-aos="fade-up"
-        data-aos-anchor-placement="top-bottom">
+        <ul class="list" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
           <li>과학적 근거<br>기반의 접근</li>
           <li>협력과 <br>파트너쉽</li>
           <li>지역 사회<br>참여와 교육</li>
@@ -164,15 +164,14 @@
     </div><!-- //.core -->
   </section>
   <section class="mision_goal">
-    <div class="tit" data-aos="fade-up"
-    data-aos-anchor-placement="center-center">
+    <div class="tit" data-aos="fade-up" data-aos-anchor-placement="center-center">
       <h2>우리의 미션과 목표</h2>
       <p>PEAT는 기후변화로 인한 환경 문제를 해결하고, 야생 동물과 그들의 서식지를 보호하는 비정부기관입니다.<br>
         우리는 재생 가능 에너지를 널리 알리고 지속 가능한 농업을 지원하여 건강한 미래를 조성합니다.<br>
         우리의 목표는 기후 탄력성과 탄소 제로 세상을 구축하고, 중요한 숲과 담수자원을 보호하며, 건강한 바다와 자연을 지키는 것입니다.</p>
     </div><!-- //.tit -->
-    <div class="mision" >
-      <div class="top"  data-aos="fade-right">
+    <div class="mision">
+      <div class="top" data-aos="fade-right">
         <img src="img/about/mision_top.png" alt="mission">
         <div class="txt">
           <h4>미션</h4>
@@ -205,7 +204,7 @@
           </ul>
         </div>
       </div>
-      <div class="bottom"  data-aos="fade-left">
+      <div class="bottom" data-aos="fade-left">
         <div class="txt">
           <h4>목표</h4>
           <ul>
@@ -249,9 +248,9 @@
   <section class="whatwedo">
     <div class="deco"></div>
     <div class="container">
-      <h2  data-aos="fade-up">우리가 하는 일</h2>
+      <h2 data-aos="fade-up">우리가 하는 일</h2>
       <div class="campaine">
-        <h3  data-aos="fade-up">캠페인</h3>
+        <h3 data-aos="fade-up">캠페인</h3>
 
         <div class="campaine_box swiper mySwiper" data-aos="fade-up" data-aos-duration="1500">
           <div class="swiper-wrapper">
@@ -298,19 +297,19 @@
 
 
       <div class="project">
-        <h3  data-aos="fade-up">프로젝트</h3>
+        <h3 data-aos="fade-up">프로젝트</h3>
         <ul>
-          <li  data-aos="flip-left">
+          <li data-aos="flip-left">
             <h4>육상</h4>
             <div class="img"><img src="img/about/project1.png" alt="아프리카 코끼리 보호 활동"></div>
             <p>아프리카 코끼리<br>보호 활동</p>
           </li>
-          <li  data-aos="flip-right">
+          <li data-aos="flip-right">
             <h4>해양</h4>
             <div class="img"><img src="img/about/project2.png" alt="해양거북이 보호 활동"></div>
             <p>해양 거북이<br>보호 활동</p>
           </li>
-          <li  data-aos="flip-left">
+          <li data-aos="flip-left">
             <h4>육상</h4>
             <div class="img"><img src="img/about/project3.png" alt="검은 코뿔소 보호 활동"></div>
             <p>검은 코뿔소<br>보호 활동</p>
@@ -367,6 +366,8 @@
       </div>
     </div><!-- //.container -->
   </footer>
+
+  <script src="js/resolutionOverlay.js"></script>
 </body>
 
 </html>

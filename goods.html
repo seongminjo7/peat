@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="css/common.css">
   <link rel="stylesheet" href="css/header_footer_btn.css">
   <link rel="stylesheet" href="css/goods.css">
+  <link rel="stylesheet" href="css/resolutionOverlay.css">
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
   <!-- <script src="js/header.js" defer></script> -->
@@ -24,6 +25,12 @@
 </head>
 
 <body>
+
+  <div id="resolutionOverlay">
+    <h1>지원하지 않는 해상도입니다</h1>
+    <p>가로 너비를 1880px 이상으로 확장해 주세요.</p>
+  </div>
+
   <div class="wrap">
 
 
@@ -33,7 +40,7 @@
         <img src="img/common/donate_btn_rotate.png" alt="donate_btn_rotate" class="btn_rotate">
       </a>
     </div><!-- //.donate_btn -->
-  
+
     <header>
       <div class="header_wrap">
         <h1><a href="index.html"><img src="./img/common/logo.png" alt="PEAT로고"></a></h1>
@@ -43,7 +50,7 @@
             <li><a href="animals.html">멸종위기동물</a></li>
             <li><a href="donate.html">후원과 참여</a></li>
             <li class="on"><a href="goods.html">굿즈샵</a></li>
-          </ul><!-- //.gnb --> 
+          </ul><!-- //.gnb -->
         </nav>
         <ul class="sub ibm">
           <li><a href="#">로그인</a></li>
@@ -90,7 +97,7 @@
             <img class="swiper-slide" src="img/Content_Image/bb_cr.png" alt="북극곰">
             <img class="swiper-slide" src="img/Content_Image/el_cr.png" alt="둥근귀코끼리">
           </div>
-        <!--   <div class="swiper-pagination"></div> -->
+          <!--   <div class="swiper-pagination"></div> -->
         </div><!-- container -->
       </section><!-- introduction -->
       <!--------------------------------------------------------->
@@ -191,7 +198,7 @@
               </div><!-- top_frame -->
             </div> <!-- img_frame -->
             <p class="list_p">#03 PEAT 텀블러</p>
-            <div class="list_btn"><a href="#">more</a></div> 
+            <div class="list_btn"><a href="#">more</a></div>
           </div><!-- lsit_product -->
         </div><!-- container -->
 
@@ -260,6 +267,9 @@
     </footer>
 
   </div><!-- //.wrap -->
+
+  <script src="js/resolutionOverlay.js"></script>
+
 </body>
 
 </html>

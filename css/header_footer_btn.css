@@ -1,17 +1,21 @@
 @charset "utf-8";
 
 body::-webkit-scrollbar {
-  width: 10px;  /* 스크롤바 너비 */
+  width: 10px;
+  /* 스크롤바 너비 */
 }
 
 body::-webkit-scrollbar-thumb {
-  height: 10%; /* 스크롤바 길이 */
-  background: #FFAA5C; /* 스크롤바 색상 */
+  height: 10%;
+  /* 스크롤바 길이 */
+  background: #FFAA5C;
+  /* 스크롤바 색상 */
   border-radius: 10px;
 }
 
 body::-webkit-scrollbar-track {
-  background: var(--wrap-color);  /*스크롤바 뒷 배경 색상*/
+  background: var(--wrap-color);
+  /*스크롤바 뒷 배경 색상*/
 }
 
 
@@ -178,7 +182,7 @@ footer {
 footer .count {
   width: 100%;
   height: 182px;
-  padding-right: 280px;
+  /* padding-right: 280px; */
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -188,8 +192,9 @@ footer .count {
 footer .count .top {
   width: 100%;
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-start;
   align-items: center;
+  gap: 10px;
 }
 
 footer .count .top .line {
@@ -209,6 +214,7 @@ footer .count .bottom {
   font-size: 128px;
   color: #BCBCBC;
   align-self: flex-end;
+  padding-right: 230px;
 }
 
 footer .count .bottom p {

@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="css/fontface.css">
   <link rel="stylesheet" href="css/common.css">
   <link rel="stylesheet" href="css/header_footer_btn.css">
+  <link rel="stylesheet" href="css/resolutionOverlay.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
   <link rel="stylesheet" href="css/donate.css">
@@ -25,6 +26,12 @@
 </head>
 
 <body>
+
+    <div id="resolutionOverlay">
+    <h1>지원하지 않는 해상도입니다</h1>
+    <p>가로 너비를 1880px 이상으로 확장해 주세요.</p>
+  </div>
+
   <div class="wrap">
     <div class="donate_btn">
       <a href="donate.html">
@@ -297,6 +304,9 @@
       </div><!-- //.container -->
     </footer>
   </div><!-- //.wrap -->
+
+  <script src="js/resolutionOverlay.js"></script>
+
 </body>
 
 </html>

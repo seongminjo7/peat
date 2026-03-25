@@ -1,0 +1,54 @@
+#resolutionOverlay {
+    /* 초기 상태는 JS에서 display를 flex로 바꿀 때까지 보이지 않아야 함 */
+    display: none; 
+    
+    /* 화면 전체를 강제로 점령 */
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important; /* dvh가 안 먹는 구형 폰 대비 vh 병행 */
+    height: 100dvh !important;
+    
+    background-color: #FFFDF8;
+    color: #FFAA5C;
+    z-index: 9999999 !important; /* 다른 어떤 요소보다 위에 */
+
+    /* 정렬 설정 */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+    /* 스크롤 및 터치 원천 봉쇄 */
+    overflow: hidden !important;
+    touch-action: none !important;
+    -ms-touch-action: none !important;
+    
+    /* 폰트 설정 */
+    font-family: 'yangjin', 'Pretendard', sans-serif;
+}
+
+/* 텍스트: 화면이 작아지면 텍스트 크기도 자동으로 줄어들게 설정 (중요) */
+#resolutionOverlay h1 {
+    /* 50px로 고정하면 모바일에서 화면을 뚫고 나갈 수 있음 */
+    font-size: clamp(24px, 8vw, 50px); 
+    font-weight: bold;
+    margin-bottom: 15px;
+    max-width: 90%;
+    word-break: keep-all;
+    white-space: normal;
+    line-height: 1.2;
+}
+
+#resolutionOverlay p {
+    /* 30px도 모바일엔 너무 큼 -> 반응형으로 조절 */
+    font-size: clamp(16px, 5vw, 30px);
+    color: #86DBC7;
+    line-height: 1.5;
+    font-weight: bold;
+    max-width: 85%;
+    margin: 0 auto;
+    word-break: keep-all;
+    white-space: normal;
+}

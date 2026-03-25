@@ -17,6 +17,7 @@
   <link rel="stylesheet" href="css/common.css">
   <link rel="stylesheet" href="css/header_footer_btn.css">
   <link rel="stylesheet" href="css/animals.css">
+  <link rel="stylesheet" href="css/resolutionOverlay.css">
   <script src="https://kit.fontawesome.com/887de07598.js" crossorigin="anonymous"></script>
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.4.10/dist/sweetalert2.min.js"></script>
@@ -28,6 +29,12 @@
 </head>
 
 <body>
+
+  <div id="resolutionOverlay">
+    <h1>지원하지 않는 해상도입니다</h1>
+    <p>가로 너비를 1880px 이상으로 확장해 주세요.</p>
+  </div>
+
   <div class="wrap">
 
     <div class="donate_btn">
@@ -414,6 +421,8 @@
 
 
   </div><!-- //.wrap -->
+
+  <script src="js/resolutionOverlay.js"></script>
 </body>
 
 </html>
